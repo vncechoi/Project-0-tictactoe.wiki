@@ -1,5 +1,3 @@
-# Welcome to the Project-0-tictactoe
-
 ## Pseudo Element Codes
 
 ### Javascript
