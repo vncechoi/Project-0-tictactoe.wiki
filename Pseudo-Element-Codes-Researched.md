@@ -1,5 +1,3 @@
-Pseudo-element codes researched
-
 ### Javascript
 
 * __Array.prototype.fill()__ - in this case we are filling the grids with 9 empty spaces so that the player cannot choose that space again if clicked
